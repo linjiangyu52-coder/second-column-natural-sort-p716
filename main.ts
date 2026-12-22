@@ -1,5 +1,5 @@
 import f from"fs"
-let d="/input/",n=f.readdirSync(d)[0],
+let d="/input/",n=f.readdirSync(d)+"",
 k=s=>s.split`\t`[1].replace(/\d+/g,m=>m.padStart(99,0)),
 r=(f.readFileSync(d+n)+"").split`\n`
 r.pop()
